@@ -126,10 +126,23 @@ python -m streamlit run app.py
 
 ## Author
 
-**Tasmay Kokamkar**
+**Tanvi Kokamkar**
 
 Machine Learning | Artificial Intelligence | Python
 
 ---
 
 *CHURNIQ AI – Turning customer data into predictive insights.*
+## 📸 Dashboard Screenshots
+
+### 1. Project Overview
+![Project Overview](dashboard_overview%201.png)
+
+### 2. Customer Prediction
+![Customer Prediction](Predict%20Customer.png)
+
+### 3. Model Intelligence
+![Model Intelligence](Model%20Intelligence.png)
+
+### 4. SHAP Feature Importance
+![SHAP Feature Importance](CHURNIQ_SHAP_Importance.png)
